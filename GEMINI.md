@@ -33,10 +33,13 @@
 ## 2. โครงสร้างโฟลเดอร์ของโปรเจกต์ (Project Directory Structure)
 ```
 c:\Project\IoT\
-├── docs\                     # เอกสารส่งงานและใบงาน Word (.docx)
-├── images\                   # คลังภาพผลงานและแบบแปลนทางวิศวกรรมหลัก (.png, .jpg)
+├── docs\                     # เอกสารส่งงาน ใบงาน Word (.docx), PDF และสำเนาชุดส่งงาน Group01
+├── images\                   # คลังภาพผลงาน ผังวงจร KiCad และแบบแปลนทางวิศวกรรมหลัก (.png, .jpg)
 │   └── raw\                  # ไฟล์ภาพร่างและภาพอ้างอิงชั่วคราว
-├── scripts\                  # สคริปต์ Python สำหรับวาดแปลนและสร้างภาพประกอบ (.py)
+├── pcb\
+│   ├── rs785\                # โปรเจกต์ต้นฉบับ KiCad 10.0 สำหรับส่งใบงานที่ 4 (Schematic Rev.0.1)
+│   └── rs485_unified_board\  # โปรเจกต์ KiCad 10.0 ฉบับสมบูรณ์รวมผืนเดียว (Unified Schematic + Single-Layer 48x32mm PCB + 3D)
+├── scripts\                  # สคริปต์ Python สำหรับสร้าง Schematic/PCB, เติมใบงาน และวาดแปลน (.py)
 ├── README.md                 # คู่มือและสารบัญโปรเจกต์ฉบับสมบูรณ์
 ├── GEMINI.md                 # สรุปสถาปัตยกรรมและกฎข้อบังคับของระบบ (Single Source of Truth)
 ├── PCB_HARDWARE_DESIGN_SPEC.md # สเปกฮาร์ดแวร์ PCB และรายการอุปกรณ์ (BOM Revision v2.2)
@@ -48,8 +51,15 @@ c:\Project\IoT\
 ## 3. Deliverables & Artifacts Generated
 * **Hardware Specification (Rev 2.2):** [PCB_HARDWARE_DESIGN_SPEC.md](file:///c:/Project/IoT/PCB_HARDWARE_DESIGN_SPEC.md)
 * **Project Specification & Engineering Requirements:** [rs_485_extension_module_project_documentation.md](file:///c:/Project/IoT/rs_485_extension_module_project_documentation.md)
-* **Word Worksheet (Revision v2.2 Completed):** [Chatchawan Taja - ใบงานที่ 2 Requirement และ System Block Diagram (Revision v2.2).docx](file:///c:/Project/IoT/docs/Chatchawan%20Taja%20-%20ใบงานที่%202%20Requirement%20และ%20System%20Block%20Diagram%20(Revision%20v2.2).docx)
-* **Word Worksheet (Original Template):** [Chatchawan Taja - ใบงานที่ 2 Requirement และ System Block Diagram.docx](file:///c:/Project/IoT/docs/Chatchawan%20Taja%20-%20ใบงานที่%202%20Requirement%20และ%20System%20Block%20Diagram.docx)
+* **KiCad 10 Unified Board Project (Full-Connected Schematic + 48x32mm Single-Layer PCB + 3D):**
+  * [rs485_unified_board.kicad_pro](file:///c:/Project/IoT/pcb/rs485_unified_board/rs485_unified_board.kicad_pro) | [rs485_unified_board.kicad_sch](file:///c:/Project/IoT/pcb/rs485_unified_board/rs485_unified_board.kicad_sch) | [rs485_unified_board.kicad_pcb](file:///c:/Project/IoT/pcb/rs485_unified_board/rs485_unified_board.kicad_pcb)
+  * [Group01_Unified_Schematic_Rev2.2.pdf](file:///c:/Project/IoT/docs/Group01_Unified_Schematic_Rev2.2.pdf) | [kicad_3d_board_isometric.png](file:///c:/Project/IoT/images/kicad_3d_board_isometric.png) | [kicad_3d_board_top.png](file:///c:/Project/IoT/images/kicad_3d_board_top.png)
+* **KiCad 10 Schematic (Rev.0.1 Source & PDF):** [rs785.kicad_sch](file:///c:/Project/IoT/pcb/rs785/rs785.kicad_sch) | [Group01_Schematic_Rev0.1.kicad_sch](file:///c:/Project/IoT/docs/Group01_Schematic_Rev0.1.kicad_sch) | [Group01_Schematic_Rev0.1.pdf](file:///c:/Project/IoT/docs/Group01_Schematic_Rev0.1.pdf)
+* **Worksheet 4 (Engineering Schematic Design & Review - Completed & Group01 Submission):**
+  * [Chatchawan Taja - ใบงานที่ 4 การออกแบบวงจรและทบทวนแบบทางวิศวกรรม (Completed).docx](file:///c:/Project/IoT/docs/Chatchawan%20Taja%20-%20ใบงานที่%204%20การออกแบบวงจรและทบทวนแบบทางวิศวกรรม%20(Completed).docx)
+  * [Group01_Engineering_Design_Rev0.1.docx](file:///c:/Project/IoT/docs/Group01_Engineering_Design_Rev0.1.docx) | [Group01_Engineering_Design_Rev0.1.pdf](file:///c:/Project/IoT/docs/Group01_Engineering_Design_Rev0.1.pdf)
+* **Worksheet 3 (Hardware Interface Design & Pin Mapping):** [Chatchawan Taja - ใบงานที่ 3 Hardware Interface Design และ Pin Mapping.docx](file:///c:/Project/IoT/docs/Chatchawan%20Taja%20-%20ใบงานที่%203%20Hardware%20Interface%20Design%20และ%20Pin%20Mapping.docx)
+* **Worksheet 2 (Revision v2.2 Completed):** [Chatchawan Taja - ใบงานที่ 2 Requirement และ System Block Diagram (Revision v2.2).docx](file:///c:/Project/IoT/docs/Chatchawan%20Taja%20-%20ใบงานที่%202%20Requirement%20และ%20System%20Block%20Diagram%20(Revision%20v2.2).docx)
 
 ### Visual Artifacts & Renders:
 1. **แบบแปลนวงจรแยกอุปกรณ์ครบถ้วน (Rev 2.2 Blueprint):** [pcb_complete_component_blueprint.png](file:///c:/Project/IoT/images/pcb_complete_component_blueprint.png)
@@ -82,8 +92,8 @@ c:\Project\IoT\
 
 ---
 
-## 5. Team Structure & Work Breakdown (4-Member Division)
-* **Member 1 (ชัชวาล ตาจา - Lead):** System Architect & Requirements Lead (System Boundary, REQ-01 ถึง 06, System Block Diagram, Interface Matrix, Document Lead)
-* **Member 2:** Hardware Schematic & PCB Design Engineer (Schematic CAD, BOM & Footprint 0805/SOIC, Single-Layer PCB Layout Zero-Crossing, DRC & Gerber)
-* **Member 3:** Embedded Firmware & Modbus Protocol Engineer (ESP32 Serial2, GPIO04 DE/RE Half-Duplex, CRC-16 Checksum, Modbus FC 0x04 Temp/Humid Decode, Flowchart)
-* **Member 4:** Hardware Assembly, System QA Testing & Documentation Specialist (PCB Soldering SMD/THT, Continuity & Short Check, Oscilloscope Waveform, Test Results Table, Final Document Assembly & Formatting)
+## 5. Team Structure & Work Breakdown (Group 01 — 4-Member Division)
+* **Member 1 — นายชัชวาล ตาจา (Lead):** System Architect & Requirements Lead (System Boundary, REQ-01 ถึง 06, System Block Diagram, Interface Matrix, Power Domain & Design Review Lead)
+* **Member 2 — นายชาญณรงค์ บุญยาว:** Hardware Schematic & PCB Design Engineer (KiCad 10 Schematic Rev.0.1, BOM & Footprint 0805/SOIC-8, Single-Layer PCB Layout Zero-Crossing, ERC/DRC & Gerber)
+* **Member 3 — นายณัฐชนน ดอกจันทร์:** Embedded Firmware & Modbus Protocol Engineer (ESP32-S3 Hardware UART, GPIO04 DE/RE Half-Duplex < 2ms, CRC-16 Checksum, Modbus FC 0x04 Temp/Humid Decode, Flowchart)
+* **Member 4 — นายภานุวัฒน์ ศรีรักษา:** Hardware Assembly, System QA Testing & Documentation Specialist (Datasheet Verification, PCB Soldering SMD/THT, Continuity & Short Check, Oscilloscope Waveform, Final Document Formatting)
