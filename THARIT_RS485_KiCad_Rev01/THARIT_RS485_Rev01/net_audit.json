@@ -1,0 +1,312 @@
+{
+  "J1": {
+    "symbol": "Host_1x6",
+    "nets": {
+      "1": "HOST_5V",
+      "2": "VIO_3V3",
+      "3": "UART_TX",
+      "4": "UART_RX",
+      "5": "MCU_DIR",
+      "6": "LOGIC_GND"
+    },
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+    "dnp": false,
+    "on_board": true
+  },
+  "U1": {
+    "symbol": "ISORS485_Functional_TBR",
+    "nets": {
+      "V5": "HOST_5V",
+      "VIO": "VIO_3V3",
+      "DI": "UART_TX",
+      "RO": "UART_RX",
+      "DIR": "MODULE_DIR",
+      "GND": "LOGIC_GND",
+      "A": "BUS_A_EXT",
+      "B": "BUS_B_EXT"
+    },
+    "footprint": "",
+    "dnp": false,
+    "on_board": false
+  },
+  "C1": {
+    "symbol": "C",
+    "nets": {
+      "1": "HOST_5V",
+      "2": "LOGIC_GND"
+    },
+    "footprint": "",
+    "dnp": false,
+    "on_board": true
+  },
+  "C2": {
+    "symbol": "C",
+    "nets": {
+      "1": "HOST_5V",
+      "2": "LOGIC_GND"
+    },
+    "footprint": "",
+    "dnp": false,
+    "on_board": true
+  },
+  "C3": {
+    "symbol": "C",
+    "nets": {
+      "1": "VIO_3V3",
+      "2": "LOGIC_GND"
+    },
+    "footprint": "",
+    "dnp": false,
+    "on_board": true
+  },
+  "C4": {
+    "symbol": "C",
+    "nets": {
+      "1": "VIO_3V3",
+      "2": "LOGIC_GND"
+    },
+    "footprint": "",
+    "dnp": false,
+    "on_board": true
+  },
+  "#FLG01": {
+    "symbol": "Power_Flag",
+    "nets": {
+      "1": "HOST_5V"
+    },
+    "footprint": "",
+    "dnp": false,
+    "on_board": false
+  },
+  "#FLG02": {
+    "symbol": "Power_Flag",
+    "nets": {
+      "1": "VIO_3V3"
+    },
+    "footprint": "",
+    "dnp": false,
+    "on_board": false
+  },
+  "#FLG03": {
+    "symbol": "Power_Flag",
+    "nets": {
+      "1": "LOGIC_GND"
+    },
+    "footprint": "",
+    "dnp": false,
+    "on_board": false
+  },
+  "R1": {
+    "symbol": "R",
+    "nets": {
+      "1": "HOST_5V",
+      "2": "LED_5V_A"
+    },
+    "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+    "dnp": false,
+    "on_board": true
+  },
+  "D1": {
+    "symbol": "LED",
+    "nets": {
+      "2": "LED_5V_A",
+      "1": "LOGIC_GND"
+    },
+    "footprint": "LED_THT:LED_D5.0mm",
+    "dnp": false,
+    "on_board": true
+  },
+  "R2": {
+    "symbol": "R",
+    "nets": {
+      "1": "VIO_3V3",
+      "2": "LED_VIO_A"
+    },
+    "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+    "dnp": false,
+    "on_board": true
+  },
+  "D2": {
+    "symbol": "LED",
+    "nets": {
+      "2": "LED_VIO_A",
+      "1": "LOGIC_GND"
+    },
+    "footprint": "LED_THT:LED_D5.0mm",
+    "dnp": false,
+    "on_board": true
+  },
+  "U2": {
+    "symbol": "SN74LVC2G04",
+    "nets": {
+      "1": "UART_TX",
+      "3": "UART_RX",
+      "5": "VIO_3V3",
+      "6": "TX_LED_DRV",
+      "4": "RX_LED_DRV",
+      "2": "LOGIC_GND"
+    },
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "dnp": false,
+    "on_board": true
+  },
+  "R3": {
+    "symbol": "R",
+    "nets": {
+      "1": "TX_LED_DRV",
+      "2": "TX_LED_A"
+    },
+    "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+    "dnp": false,
+    "on_board": true
+  },
+  "D3": {
+    "symbol": "LED",
+    "nets": {
+      "2": "TX_LED_A",
+      "1": "LOGIC_GND"
+    },
+    "footprint": "LED_THT:LED_D5.0mm",
+    "dnp": false,
+    "on_board": true
+  },
+  "R4": {
+    "symbol": "R",
+    "nets": {
+      "1": "RX_LED_DRV",
+      "2": "RX_LED_A"
+    },
+    "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+    "dnp": false,
+    "on_board": true
+  },
+  "D4": {
+    "symbol": "LED",
+    "nets": {
+      "2": "RX_LED_A",
+      "1": "LOGIC_GND"
+    },
+    "footprint": "LED_THT:LED_D5.0mm",
+    "dnp": false,
+    "on_board": true
+  },
+  "JP2": {
+    "symbol": "Direction_Selector",
+    "nets": {
+      "1": "MCU_DIR",
+      "2": "MODULE_DIR",
+      "3": "AUTO_DIR_TBR"
+    },
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "dnp": false,
+    "on_board": true
+  },
+  "R5": {
+    "symbol": "R",
+    "nets": {
+      "1": "MODULE_DIR",
+      "2": "LOGIC_GND"
+    },
+    "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+    "dnp": false,
+    "on_board": true
+  },
+  "TP1": {
+    "symbol": "TestPoint",
+    "nets": {
+      "1": "HOST_5V"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "dnp": false,
+    "on_board": true
+  },
+  "TP2": {
+    "symbol": "TestPoint",
+    "nets": {
+      "1": "VIO_3V3"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "dnp": false,
+    "on_board": true
+  },
+  "TP3": {
+    "symbol": "TestPoint",
+    "nets": {
+      "1": "UART_TX"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "dnp": false,
+    "on_board": true
+  },
+  "TP4": {
+    "symbol": "TestPoint",
+    "nets": {
+      "1": "UART_RX"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "dnp": false,
+    "on_board": true
+  },
+  "TP5": {
+    "symbol": "TestPoint",
+    "nets": {
+      "1": "MODULE_DIR"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "dnp": false,
+    "on_board": true
+  },
+  "TP6": {
+    "symbol": "TestPoint",
+    "nets": {
+      "1": "LOGIC_GND"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+    "dnp": false,
+    "on_board": true
+  },
+  "J2": {
+    "symbol": "Aux_1x6",
+    "nets": {
+      "1": "VIO_3V3",
+      "2": "LOGIC_GND",
+      "3": "UART_TX",
+      "4": "UART_RX",
+      "5": "MODULE_DIR",
+      "6": "AUX_GPIO_TBR"
+    },
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+    "dnp": false,
+    "on_board": true
+  },
+  "J3": {
+    "symbol": "Bus_Option_1x2",
+    "nets": {
+      "1": "BUS_A_EXT",
+      "2": "BUS_B_EXT"
+    },
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "dnp": true,
+    "on_board": true
+  },
+  "JP1": {
+    "symbol": "Jumper",
+    "nets": {
+      "1": "BUS_A_EXT",
+      "2": "TERM_SW"
+    },
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "dnp": true,
+    "on_board": true
+  },
+  "R6": {
+    "symbol": "R",
+    "nets": {
+      "1": "TERM_SW",
+      "2": "BUS_B_EXT"
+    },
+    "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+    "dnp": true,
+    "on_board": true
+  }
+}

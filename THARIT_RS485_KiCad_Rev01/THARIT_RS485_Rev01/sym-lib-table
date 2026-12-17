@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "THARIT_RS485") (type "KiCad") (uri "${KIPRJMOD}/THARIT_RS485.kicad_sym") (options "") (descr "Preliminary teaching symbols")))
